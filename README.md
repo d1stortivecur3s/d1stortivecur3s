@@ -16,7 +16,6 @@ $${\color{#49b9d2}\textsf{I usually sit near my friends or just randomly sit dow
 $${\color{#49b9d2}\textsf{Sometimes i will be very quiet but dont worry much !! Because I'm a introvert so}}$$
 $${\color{#49b9d2}\textsf{i dont usually open up with strangers,just give me some time.  And don't copy my skin or take inspo if you}}$$
 $${\color{#49b9d2}\textsf{didn't have my permission unless you whisper me to ask.}}$$
-$${\color{#49b9d2}\textsf{𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡𓎢𓎠𓎟𓎠𓎡}}$$
 
 <p align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/5823bbcb-895b-4b5c-8592-1fee3f47ccda" />
 
