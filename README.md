@@ -6,7 +6,7 @@
 
 
 
-$${\color{#49b9d2}\textsf{Hallo!!!! Please call me Len, Meuso or any fictionkin name. Call me whatever suit you!}}$$
+$${\color{#393441}\textsf{Hallo!!!! Please call me Len, Meuso or any fictionkin name. Call me whatever suit you!}}$$
 $${\color{#49b9d2}\textsf{C\*h and w2i heavily encouraged.I love cuddles and making new friends!!⑅}}$$
 
 
@@ -17,7 +17,7 @@ $${\color{#49b9d2}\textsf{Sometimes i will be very quiet but dont worry much !! 
 $${\color{#49b9d2}\textsf{i dont usually open up with strangers,just give me some time.  And don't copy my skin or take inspo if you}}$$
 $${\color{#49b9d2}\textsf{didn't have my permission unless you whisper me to ask.}}$$
 
-<p align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/5823bbcb-895b-4b5c-8592-1fee3f47ccda" />
+<p align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f648a7de-5695-43c3-a4be-485e7bd13660" />
 
 
 
